@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Neon Cyberpunk Developer Workspace.png" width="100%" alt="My Developer Banner">
+</p>
+
 # Hey, I'm Aditya! 👋
 
 ### Aspiring Software Development Engineer | IIT Guwahati
