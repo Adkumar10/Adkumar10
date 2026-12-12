@@ -7,27 +7,29 @@ I'm an undergraduate student in Chemical Science and Technology at IIT Guwahati,
 I enjoy learning by building projects and exploring how technology is changing and helping our real-world problems.
 
 ### 🚀 Currently Working On
-- Strengthening all about Python programming.
-- Learning Data Structures and Algorithms.
-- Building independent Projects to help in different ways.
-- Exploring software development and automation.
+- Strengthening My Python programming.
+- Learning Web Development.
+- Exploring AI
+- Building independent Projects with my Skills.
+- Exploring software development and AI.
 
 ### 🛠️ Technical Skills
 
 **Languages:** Python, HTML, CSS, JS, Java, SQL, and exploring more.
 
-**Tools:** VS Code, Git, GitHub, Replit,
+**Tools:** VS Code, Git, GitHub, Replit.
 
 ### 📌 Featured Projects
 
 Projects will be added here as I build and complete them.
 
 ### 🎯 My Goals
-- Build useful real-world applications.
-- Improve problem-solving skills.
-- Contribute to open-source projects.
-- Participate in hackathons.
-- Work towards software engineering internships.
+- Build scalable, reliable, and intelligent software systems.
+- Develop products that solve meaningful real-world problems.
+- Strengthen problem-solving, algorithms, and system design.
+- Explore the intersection of AI, automation, and software engineering.
+- Grow into an engineer capable of building technology from idea to deployment.
+
 
 ### 🤝 Let's Connect
 
